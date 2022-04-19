@@ -1,3 +1,3 @@
-Welcome to the godot-line3d wiki!
+Welcome to the godot-polyliner wiki!
 
 Work in progress.
